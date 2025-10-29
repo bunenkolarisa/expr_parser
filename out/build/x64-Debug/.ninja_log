@@ -1,0 +1,6 @@
+# ninja log v5
+8	786	7834592744294040	CMakeFiles/expr_parser.dir/src/tree.cpp.obj	7d366484319467b2
+1	805	7834592744314037	CMakeFiles/expr_parser.dir/src/node.cpp.obj	342ed2e95c9e0170
+12	808	7834592744334036	CMakeFiles/expr_parser.dir/src/parser.cpp.obj	48fb01cf0474c950
+5	808	7834592744405285	CMakeFiles/expr_parser.dir/main.cpp.obj	507c9688d7c13304
+809	1091	7834592747380715	expr_parser.exe	f1f844878105e752
